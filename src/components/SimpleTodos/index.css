@@ -1,0 +1,16 @@
+.simple-todos-container {
+  background-color: #ffc2a0;
+  min-height: 100vh;
+  padding: 30px;
+  font-family: 'Roboto';
+}
+
+.heading {
+  color: #ff8542;
+  text-align: center;
+}
+
+.todos-list {
+  list-style-type: none;
+  padding-left: 0;
+}
